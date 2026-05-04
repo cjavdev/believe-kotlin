@@ -283,6 +283,30 @@ private constructor(
 
         fun _json(): JsonValue? = _json
 
+        /**
+         * Maps this instance's current variant to a value of type [T] using the given [visitor].
+         *
+         * Note that this method is _not_ forwards compatible with new variants from the API, unless
+         * [visitor] overrides [Visitor.unknown]. To handle variants not known to this version of
+         * the SDK gracefully, consider overriding [Visitor.unknown]:
+         * ```kotlin
+         * import com.believe.api.core.JsonValue
+         *
+         * val result: String? = updates.accept(object : Updates.Visitor<String?> {
+         *     override fun visitPlayerUpdate(playerUpdate: PlayerUpdate): String? = playerUpdate.toString()
+         *
+         *     // ...
+         *
+         *     override fun unknown(json: JsonValue?): String? {
+         *         // Or inspect the `json`.
+         *         return null
+         *     }
+         * })
+         * ```
+         *
+         * @throws BelieveInvalidDataException if [Visitor.unknown] is not overridden in [visitor]
+         *   and the current variant is unknown.
+         */
         fun <T> accept(visitor: Visitor<T>): T =
             when {
                 playerUpdate != null -> visitor.visitPlayerUpdate(playerUpdate)
@@ -295,6 +319,15 @@ private constructor(
 
         private var validated: Boolean = false
 
+        /**
+         * Validates that the types of all values in this object match their expected types
+         * recursively.
+         *
+         * This method is _not_ forwards compatible with new types from the API for existing fields.
+         *
+         * @throws BelieveInvalidDataException if any value type in this object doesn't match its
+         *   expected type.
+         */
         fun validate(): Updates = apply {
             if (validated) {
                 return@apply
@@ -848,6 +881,16 @@ private constructor(
 
             private var validated: Boolean = false
 
+            /**
+             * Validates that the types of all values in this object match their expected types
+             * recursively.
+             *
+             * This method is _not_ forwards compatible with new types from the API for existing
+             * fields.
+             *
+             * @throws BelieveInvalidDataException if any value type in this object doesn't match
+             *   its expected type.
+             */
             fun validate(): PlayerUpdate = apply {
                 if (validated) {
                     return@apply
@@ -1196,6 +1239,16 @@ private constructor(
 
             private var validated: Boolean = false
 
+            /**
+             * Validates that the types of all values in this object match their expected types
+             * recursively.
+             *
+             * This method is _not_ forwards compatible with new types from the API for existing
+             * fields.
+             *
+             * @throws BelieveInvalidDataException if any value type in this object doesn't match
+             *   its expected type.
+             */
             fun validate(): CoachUpdate = apply {
                 if (validated) {
                     return@apply
@@ -1544,6 +1597,16 @@ private constructor(
 
             private var validated: Boolean = false
 
+            /**
+             * Validates that the types of all values in this object match their expected types
+             * recursively.
+             *
+             * This method is _not_ forwards compatible with new types from the API for existing
+             * fields.
+             *
+             * @throws BelieveInvalidDataException if any value type in this object doesn't match
+             *   its expected type.
+             */
             fun validate(): MedicalStaffUpdate = apply {
                 if (validated) {
                     return@apply
@@ -1855,6 +1918,16 @@ private constructor(
 
             private var validated: Boolean = false
 
+            /**
+             * Validates that the types of all values in this object match their expected types
+             * recursively.
+             *
+             * This method is _not_ forwards compatible with new types from the API for existing
+             * fields.
+             *
+             * @throws BelieveInvalidDataException if any value type in this object doesn't match
+             *   its expected type.
+             */
             fun validate(): EquipmentManagerUpdate = apply {
                 if (validated) {
                     return@apply
