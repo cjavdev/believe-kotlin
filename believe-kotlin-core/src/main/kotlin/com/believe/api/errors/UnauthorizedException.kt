@@ -5,10 +5,14 @@ package com.believe.api.errors
 import com.believe.api.core.JsonValue
 import com.believe.api.core.checkRequired
 import com.believe.api.core.http.Headers
+import com.believe.api.core.jsonMapper
 
 class UnauthorizedException
 private constructor(private val headers: Headers, private val body: JsonValue, cause: Throwable?) :
-    BelieveServiceException("401: $body", cause) {
+    BelieveServiceException(
+        "401: ${if (body.isMissing()) "Unknown" else jsonMapper().writeValueAsString(body)}",
+        cause,
+    ) {
 
     override fun statusCode(): Int = 401
 
