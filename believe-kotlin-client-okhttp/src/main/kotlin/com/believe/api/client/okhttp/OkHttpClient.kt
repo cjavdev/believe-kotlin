@@ -1,17 +1,5 @@
 package com.believe.api.client.okhttp
 
-<<<<<<< HEAD:believe-kotlin-client-okhttp/src/main/kotlin/dev/cjav/believe/client/okhttp/OkHttpClient.kt
-import dev.cjav.believe.core.RequestOptions
-import dev.cjav.believe.core.Timeout
-import dev.cjav.believe.core.http.Headers
-import dev.cjav.believe.core.http.HttpClient
-import dev.cjav.believe.core.http.HttpMethod
-import dev.cjav.believe.core.http.HttpRequest
-import dev.cjav.believe.core.http.HttpRequestBody
-import dev.cjav.believe.core.http.HttpResponse
-import dev.cjav.believe.core.http.ProxyAuthenticator
-import dev.cjav.believe.errors.BelieveIoException
-=======
 import com.believe.api.core.RequestOptions
 import com.believe.api.core.Timeout
 import com.believe.api.core.http.Headers
@@ -20,8 +8,8 @@ import com.believe.api.core.http.HttpMethod
 import com.believe.api.core.http.HttpRequest
 import com.believe.api.core.http.HttpRequestBody
 import com.believe.api.core.http.HttpResponse
+import com.believe.api.core.http.ProxyAuthenticator
 import com.believe.api.errors.BelieveIoException
->>>>>>> ddcc5d3 (Apply custom code):believe-kotlin-client-okhttp/src/main/kotlin/com/believe/api/client/okhttp/OkHttpClient.kt
 import java.io.IOException
 import java.io.InputStream
 import java.io.OutputStream

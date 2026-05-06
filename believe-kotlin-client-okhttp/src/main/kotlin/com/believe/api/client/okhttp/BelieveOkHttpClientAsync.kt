@@ -9,22 +9,10 @@ import com.believe.api.core.Sleeper
 import com.believe.api.core.Timeout
 import com.believe.api.core.http.Headers
 import com.believe.api.core.http.HttpClient
+import com.believe.api.core.http.ProxyAuthenticator
 import com.believe.api.core.http.QueryParams
 import com.believe.api.core.jsonMapper
 import com.fasterxml.jackson.databind.json.JsonMapper
-<<<<<<< HEAD:believe-kotlin-client-okhttp/src/main/kotlin/dev/cjav/believe/client/okhttp/BelieveOkHttpClientAsync.kt
-import dev.cjav.believe.client.BelieveClientAsync
-import dev.cjav.believe.client.BelieveClientAsyncImpl
-import dev.cjav.believe.core.ClientOptions
-import dev.cjav.believe.core.Sleeper
-import dev.cjav.believe.core.Timeout
-import dev.cjav.believe.core.http.Headers
-import dev.cjav.believe.core.http.HttpClient
-import dev.cjav.believe.core.http.ProxyAuthenticator
-import dev.cjav.believe.core.http.QueryParams
-import dev.cjav.believe.core.jsonMapper
-=======
->>>>>>> ddcc5d3 (Apply custom code):believe-kotlin-client-okhttp/src/main/kotlin/com/believe/api/client/okhttp/BelieveOkHttpClientAsync.kt
 import java.net.Proxy
 import java.time.Clock
 import java.time.Duration
