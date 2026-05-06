@@ -1,5 +1,4 @@
 plugins {
-    id("io.github.gradle-nexus.publish-plugin") version "1.1.0"
     id("org.jetbrains.dokka") version "2.0.0"
 }
 
@@ -8,8 +7,8 @@ repositories {
 }
 
 allprojects {
-    group = "com.believe.api"
-    version = "0.8.0" // x-release-please-version
+    group = "dev.cjav.believe"
+    version = "0.5.0" // x-release-please-version
 }
 
 subprojects {
@@ -22,7 +21,6 @@ subprojects {
         group = "Verification"
         description = "Verifies all source files are formatted."
     }
-    apply(plugin = "org.jetbrains.dokka")
 }
 
 subprojects {
@@ -34,16 +32,4 @@ tasks.named("dokkaHtmlCollector").configure {
     subprojects.flatMap { it.tasks }
         .filter { it.project.name != "believe-kotlin" && it.name == "dokkaJavadocJar" }
         .forEach { mustRunAfter(it) }
-}
-
-nexusPublishing {
-    repositories {
-        sonatype {
-            nexusUrl.set(uri("https://s01.oss.sonatype.org/service/local/"))
-            snapshotRepositoryUrl.set(uri("https://s01.oss.sonatype.org/content/repositories/snapshots/"))
-
-            username.set(System.getenv("SONATYPE_USERNAME"))
-            password.set(System.getenv("SONATYPE_PASSWORD"))
-        }
-    }
 }
