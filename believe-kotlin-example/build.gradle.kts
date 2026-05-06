@@ -11,7 +11,7 @@ dependencies {
 application {
     // Use `./gradlew :believe-kotlin-example:run` to run `Main`
     // Use `./gradlew :believe-kotlin-example:run -Pexample=Something` to run `SomethingExample`
-    mainClass = "dev.cjav.believe.example.${
+    mainClass = "com.believe.api.example.${
         if (project.hasProperty("example"))
             "${project.property("example")}ExampleKt"
         else

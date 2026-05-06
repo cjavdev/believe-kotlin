@@ -2,15 +2,28 @@
 
 <!-- x-release-please-start-version -->
 
+<<<<<<< HEAD
+[![Maven Central](https://img.shields.io/maven-central/v/dev.cjav.believe/believe-kotlin)](https://central.sonatype.com/artifact/dev.cjav.believe/believe-kotlin/0.8.1)
+[![javadoc](https://javadoc.io/badge2/dev.cjav.believe/believe-kotlin/0.8.1/javadoc.svg)](https://javadoc.io/doc/dev.cjav.believe/believe-kotlin/0.8.1)
+=======
+<<<<<<< HEAD
 [![Maven Central](https://img.shields.io/maven-central/v/dev.cjav.believe/believe-kotlin)](https://central.sonatype.com/artifact/dev.cjav.believe/believe-kotlin/0.8.1)
 [![javadoc](https://javadoc.io/badge2/dev.cjav.believe/believe-kotlin/0.8.1/javadoc.svg)](https://javadoc.io/doc/dev.cjav.believe/believe-kotlin/0.8.0)
+=======
+[![Maven Central](https://img.shields.io/maven-central/v/com.believe.api/believe-kotlin)](https://central.sonatype.com/artifact/com.believe.api/believe-kotlin/0.8.0)
+[![javadoc](https://javadoc.io/badge2/com.believe.api/believe-kotlin/0.8.0/javadoc.svg)](https://javadoc.io/doc/com.believe.api/believe-kotlin/0.8.0)
+>>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
+>>>>>>> f4cffe6 (Apply custom code)
 
 <!-- x-release-please-end -->
 
 The Believe Kotlin SDK provides convenient access to the Believe REST API from applications written in Kotlin.
 
+<<<<<<< HEAD
 The Believe Kotlin SDK is similar to the Believe Java SDK but with minor differences that make it more ergonomic for use in Kotlin, such as nullable values instead of `Optional`, `Sequence` instead of `Stream`, and suspend functions instead of `CompletableFuture`.
 
+=======
+>>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
 It is generated with [Stainless](https://www.stainless.com/).
 
 ## MCP Server
@@ -24,7 +37,15 @@ Use the Believe MCP Server to enable AI assistants to interact with this API, al
 
 <!-- x-release-please-start-version -->
 
+<<<<<<< HEAD
 KDocs are available on [javadoc.io](https://javadoc.io/doc/dev.cjav.believe/believe-kotlin/0.8.1).
+=======
+<<<<<<< HEAD
+KDocs are available on [javadoc.io](https://javadoc.io/doc/dev.cjav.believe/believe-kotlin/0.8.1).
+=======
+KDocs are available on [javadoc.io](https://javadoc.io/doc/com.believe.api/believe-kotlin/0.8.0).
+>>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
+>>>>>>> f4cffe6 (Apply custom code)
 
 <!-- x-release-please-end -->
 
@@ -35,16 +56,33 @@ KDocs are available on [javadoc.io](https://javadoc.io/doc/dev.cjav.believe/beli
 ### Gradle
 
 ```kotlin
+<<<<<<< HEAD
 implementation("dev.cjav.believe:believe-kotlin:0.8.1")
+=======
+<<<<<<< HEAD
+implementation("dev.cjav.believe:believe-kotlin:0.8.1")
+=======
+implementation("com.believe.api:believe-kotlin:0.8.0")
+>>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
+>>>>>>> f4cffe6 (Apply custom code)
 ```
 
 ### Maven
 
 ```xml
 <dependency>
+<<<<<<< HEAD
   <groupId>dev.cjav.believe</groupId>
   <artifactId>believe-kotlin</artifactId>
   <version>0.8.1</version>
+<<<<<<< HEAD
+=======
+=======
+  <groupId>com.believe.api</groupId>
+  <artifactId>believe-kotlin</artifactId>
+  <version>0.8.0</version>
+>>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
+>>>>>>> f4cffe6 (Apply custom code)
 </dependency>
 ```
 
@@ -57,10 +95,17 @@ This library requires Java 8 or later.
 ## Usage
 
 ```kotlin
+<<<<<<< HEAD
 import dev.cjav.believe.client.BelieveClient
 import dev.cjav.believe.client.okhttp.BelieveOkHttpClient
 import dev.cjav.believe.models.characters.CharacterListPage
 import dev.cjav.believe.models.characters.CharacterListParams
+=======
+import com.believe.api.client.BelieveClient
+import com.believe.api.client.okhttp.BelieveOkHttpClient
+import com.believe.api.models.characters.CharacterListPage
+import com.believe.api.models.characters.CharacterListParams
+>>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
 
 // Configures using the `believe.apiKey` and `believe.baseUrl` system properties
 // Or configures using the `BELIEVE_API_KEY` and `BELIEVE_BASE_URL` environment variables
@@ -74,8 +119,13 @@ val page: CharacterListPage = client.characters().list()
 Configure the client using system properties or environment variables:
 
 ```kotlin
+<<<<<<< HEAD
 import dev.cjav.believe.client.BelieveClient
 import dev.cjav.believe.client.okhttp.BelieveOkHttpClient
+=======
+import com.believe.api.client.BelieveClient
+import com.believe.api.client.okhttp.BelieveOkHttpClient
+>>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
 
 // Configures using the `believe.apiKey` and `believe.baseUrl` system properties
 // Or configures using the `BELIEVE_API_KEY` and `BELIEVE_BASE_URL` environment variables
@@ -85,8 +135,13 @@ val client: BelieveClient = BelieveOkHttpClient.fromEnv()
 Or manually:
 
 ```kotlin
+<<<<<<< HEAD
 import dev.cjav.believe.client.BelieveClient
 import dev.cjav.believe.client.okhttp.BelieveOkHttpClient
+=======
+import com.believe.api.client.BelieveClient
+import com.believe.api.client.okhttp.BelieveOkHttpClient
+>>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
 
 val client: BelieveClient = BelieveOkHttpClient.builder()
     .apiKey("My API Key")
@@ -96,8 +151,13 @@ val client: BelieveClient = BelieveOkHttpClient.builder()
 Or using a combination of the two approaches:
 
 ```kotlin
+<<<<<<< HEAD
 import dev.cjav.believe.client.BelieveClient
 import dev.cjav.believe.client.okhttp.BelieveOkHttpClient
+=======
+import com.believe.api.client.BelieveClient
+import com.believe.api.client.okhttp.BelieveOkHttpClient
+>>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
 
 val client: BelieveClient = BelieveOkHttpClient.builder()
     // Configures using the `believe.apiKey` and `believe.baseUrl` system properties
@@ -125,7 +185,11 @@ System properties take precedence over environment variables.
 To temporarily use a modified client configuration, while reusing the same connection and thread pools, call `withOptions()` on any client or service:
 
 ```kotlin
+<<<<<<< HEAD
 import dev.cjav.believe.client.BelieveClient
+=======
+import com.believe.api.client.BelieveClient
+>>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
 
 val clientWithOptions: BelieveClient = client.withOptions {
     it.baseUrl("https://example.com")
@@ -154,10 +218,17 @@ Because each class is immutable, builder modification will _never_ affect alread
 The default client is synchronous. To switch to asynchronous execution, call the `async()` method:
 
 ```kotlin
+<<<<<<< HEAD
 import dev.cjav.believe.client.BelieveClient
 import dev.cjav.believe.client.okhttp.BelieveOkHttpClient
 import dev.cjav.believe.models.characters.CharacterListPageAsync
 import dev.cjav.believe.models.characters.CharacterListParams
+=======
+import com.believe.api.client.BelieveClient
+import com.believe.api.client.okhttp.BelieveOkHttpClient
+import com.believe.api.models.characters.CharacterListPageAsync
+import com.believe.api.models.characters.CharacterListParams
+>>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
 
 // Configures using the `believe.apiKey` and `believe.baseUrl` system properties
 // Or configures using the `BELIEVE_API_KEY` and `BELIEVE_BASE_URL` environment variables
@@ -169,10 +240,17 @@ val page: CharacterListPageAsync = client.async().characters().list()
 Or create an asynchronous client from the beginning:
 
 ```kotlin
+<<<<<<< HEAD
 import dev.cjav.believe.client.BelieveClientAsync
 import dev.cjav.believe.client.okhttp.BelieveOkHttpClientAsync
 import dev.cjav.believe.models.characters.CharacterListPageAsync
 import dev.cjav.believe.models.characters.CharacterListParams
+=======
+import com.believe.api.client.BelieveClientAsync
+import com.believe.api.client.okhttp.BelieveOkHttpClientAsync
+import com.believe.api.models.characters.CharacterListPageAsync
+import com.believe.api.models.characters.CharacterListParams
+>>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
 
 // Configures using the `believe.apiKey` and `believe.baseUrl` system properties
 // Or configures using the `BELIEVE_API_KEY` and `BELIEVE_BASE_URL` environment variables
@@ -190,8 +268,13 @@ The SDK defines methods that accept files.
 To upload a file, pass a [`Path`](https://docs.oracle.com/javase/8/docs/api/java/nio/file/Path.html):
 
 ```kotlin
+<<<<<<< HEAD
 import dev.cjav.believe.models.teams.logo.FileUpload
 import dev.cjav.believe.models.teams.logo.LogoUploadParams
+=======
+import com.believe.api.models.teams.logo.FileUpload
+import com.believe.api.models.teams.logo.LogoUploadParams
+>>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
 import java.nio.file.Paths
 
 val params: LogoUploadParams = LogoUploadParams.builder()
@@ -204,8 +287,13 @@ val fileUpload: FileUpload = client.teams().logo().upload(params)
 Or an arbitrary [`InputStream`](https://docs.oracle.com/javase/8/docs/api/java/io/InputStream.html):
 
 ```kotlin
+<<<<<<< HEAD
 import dev.cjav.believe.models.teams.logo.FileUpload
 import dev.cjav.believe.models.teams.logo.LogoUploadParams
+=======
+import com.believe.api.models.teams.logo.FileUpload
+import com.believe.api.models.teams.logo.LogoUploadParams
+>>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
 import java.net.URL
 
 val params: LogoUploadParams = LogoUploadParams.builder()
@@ -218,8 +306,13 @@ val fileUpload: FileUpload = client.teams().logo().upload(params)
 Or a `ByteArray`:
 
 ```kotlin
+<<<<<<< HEAD
 import dev.cjav.believe.models.teams.logo.FileUpload
 import dev.cjav.believe.models.teams.logo.LogoUploadParams
+=======
+import com.believe.api.models.teams.logo.FileUpload
+import com.believe.api.models.teams.logo.LogoUploadParams
+>>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
 
 val params: LogoUploadParams = LogoUploadParams.builder()
     .teamId("team_id")
@@ -228,12 +321,21 @@ val params: LogoUploadParams = LogoUploadParams.builder()
 val fileUpload: FileUpload = client.teams().logo().upload(params)
 ```
 
+<<<<<<< HEAD
 Note that when passing a non-`Path` its filename is unknown so it will not be included in the request. To manually set a filename, pass a [`MultipartField`](believe-kotlin-core/src/main/kotlin/dev/cjav/believe/core/Values.kt):
 
 ```kotlin
 import dev.cjav.believe.core.MultipartField
 import dev.cjav.believe.models.teams.logo.FileUpload
 import dev.cjav.believe.models.teams.logo.LogoUploadParams
+=======
+Note that when passing a non-`Path` its filename is unknown so it will not be included in the request. To manually set a filename, pass a [`MultipartField`](believe-kotlin-core/src/main/kotlin/com/believe/api/core/Values.kt):
+
+```kotlin
+import com.believe.api.core.MultipartField
+import com.believe.api.models.teams.logo.FileUpload
+import com.believe.api.models.teams.logo.LogoUploadParams
+>>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
 import java.io.InputStream
 import java.net.URL
 
@@ -254,10 +356,17 @@ The SDK defines methods that deserialize responses into instances of Kotlin clas
 To access this data, prefix any HTTP method call on a client or service with `withRawResponse()`:
 
 ```kotlin
+<<<<<<< HEAD
 import dev.cjav.believe.core.http.Headers
 import dev.cjav.believe.core.http.HttpResponseFor
 import dev.cjav.believe.models.characters.CharacterListPage
 import dev.cjav.believe.models.characters.CharacterListParams
+=======
+import com.believe.api.core.http.Headers
+import com.believe.api.core.http.HttpResponseFor
+import com.believe.api.models.characters.CharacterListPage
+import com.believe.api.models.characters.CharacterListParams
+>>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
 
 val page: HttpResponseFor<CharacterListPage> = client.characters().withRawResponse().list()
 
@@ -268,7 +377,11 @@ val headers: Headers = page.headers()
 You can still deserialize the response into an instance of a Kotlin class if needed:
 
 ```kotlin
+<<<<<<< HEAD
 import dev.cjav.believe.models.characters.CharacterListPage
+=======
+import com.believe.api.models.characters.CharacterListPage
+>>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
 
 val parsedPage: CharacterListPage = page.parse()
 ```
@@ -277,6 +390,7 @@ val parsedPage: CharacterListPage = page.parse()
 
 The SDK throws custom unchecked exception types:
 
+<<<<<<< HEAD
 - [`BelieveServiceException`](believe-kotlin-core/src/main/kotlin/dev/cjav/believe/errors/BelieveServiceException.kt): Base class for HTTP errors. See this table for which exception subclass is thrown for each HTTP status code:
 
   | Status | Exception                                                                                                                       |
@@ -297,6 +411,28 @@ The SDK throws custom unchecked exception types:
 - [`BelieveInvalidDataException`](believe-kotlin-core/src/main/kotlin/dev/cjav/believe/errors/BelieveInvalidDataException.kt): Failure to interpret successfully parsed data. For example, when accessing a property that's supposed to be required, but the API unexpectedly omitted it from the response.
 
 - [`BelieveException`](believe-kotlin-core/src/main/kotlin/dev/cjav/believe/errors/BelieveException.kt): Base class for all exceptions. Most errors will result in one of the previously mentioned ones, but completely generic errors may be thrown using the base class.
+=======
+- [`BelieveServiceException`](believe-kotlin-core/src/main/kotlin/com/believe/api/errors/BelieveServiceException.kt): Base class for HTTP errors. See this table for which exception subclass is thrown for each HTTP status code:
+
+  | Status | Exception                                                                                                                      |
+  | ------ | ------------------------------------------------------------------------------------------------------------------------------ |
+  | 400    | [`BadRequestException`](believe-kotlin-core/src/main/kotlin/com/believe/api/errors/BadRequestException.kt)                     |
+  | 401    | [`UnauthorizedException`](believe-kotlin-core/src/main/kotlin/com/believe/api/errors/UnauthorizedException.kt)                 |
+  | 403    | [`PermissionDeniedException`](believe-kotlin-core/src/main/kotlin/com/believe/api/errors/PermissionDeniedException.kt)         |
+  | 404    | [`NotFoundException`](believe-kotlin-core/src/main/kotlin/com/believe/api/errors/NotFoundException.kt)                         |
+  | 422    | [`UnprocessableEntityException`](believe-kotlin-core/src/main/kotlin/com/believe/api/errors/UnprocessableEntityException.kt)   |
+  | 429    | [`RateLimitException`](believe-kotlin-core/src/main/kotlin/com/believe/api/errors/RateLimitException.kt)                       |
+  | 5xx    | [`InternalServerException`](believe-kotlin-core/src/main/kotlin/com/believe/api/errors/InternalServerException.kt)             |
+  | others | [`UnexpectedStatusCodeException`](believe-kotlin-core/src/main/kotlin/com/believe/api/errors/UnexpectedStatusCodeException.kt) |
+
+- [`BelieveIoException`](believe-kotlin-core/src/main/kotlin/com/believe/api/errors/BelieveIoException.kt): I/O networking errors.
+
+- [`BelieveRetryableException`](believe-kotlin-core/src/main/kotlin/com/believe/api/errors/BelieveRetryableException.kt): Generic error indicating a failure that could be retried by the client.
+
+- [`BelieveInvalidDataException`](believe-kotlin-core/src/main/kotlin/com/believe/api/errors/BelieveInvalidDataException.kt): Failure to interpret successfully parsed data. For example, when accessing a property that's supposed to be required, but the API unexpectedly omitted it from the response.
+
+- [`BelieveException`](believe-kotlin-core/src/main/kotlin/com/believe/api/errors/BelieveException.kt): Base class for all exceptions. Most errors will result in one of the previously mentioned ones, but completely generic errors may be thrown using the base class.
+>>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
 
 ## Pagination
 
@@ -309,7 +445,11 @@ To iterate through all results across all pages, use the `autoPager()` method, w
 When using the synchronous client, the method returns a [`Sequence`](https://kotlinlang.org/docs/sequences.html)
 
 ```kotlin
+<<<<<<< HEAD
 import dev.cjav.believe.models.characters.CharacterListPage
+=======
+import com.believe.api.models.characters.CharacterListPage
+>>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
 
 val page: CharacterListPage = client.characters().list()
 page.autoPager()
@@ -320,7 +460,11 @@ page.autoPager()
 When using the asynchronous client, the method returns a [`Flow`](https://kotlinlang.org/docs/flow.html):
 
 ```kotlin
+<<<<<<< HEAD
 import dev.cjav.believe.models.characters.CharacterListPageAsync
+=======
+import com.believe.api.models.characters.CharacterListPageAsync
+>>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
 
 val page: CharacterListPageAsync = client.async().characters().list()
 page.autoPager()
@@ -334,8 +478,13 @@ To access individual page items and manually request the next page, use the `ite
 `hasNextPage()`, and `nextPage()` methods:
 
 ```kotlin
+<<<<<<< HEAD
 import dev.cjav.believe.models.characters.Character
 import dev.cjav.believe.models.characters.CharacterListPage
+=======
+import com.believe.api.models.characters.Character
+import com.believe.api.models.characters.CharacterListPage
+>>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
 
 val page: CharacterListPage = client.characters().list()
 while (true) {
@@ -379,7 +528,11 @@ The SDK depends on [Jackson](https://github.com/FasterXML/jackson) for JSON seri
 
 The SDK throws an exception if it detects an incompatible Jackson version at runtime (e.g. if the default version was overridden in your Maven or Gradle config).
 
+<<<<<<< HEAD
 If the SDK threw an exception, but you're _certain_ the version is compatible, then disable the version check using the `checkJacksonVersionCompatibility` on [`BelieveOkHttpClient`](believe-kotlin-client-okhttp/src/main/kotlin/dev/cjav/believe/client/okhttp/BelieveOkHttpClient.kt) or [`BelieveOkHttpClientAsync`](believe-kotlin-client-okhttp/src/main/kotlin/dev/cjav/believe/client/okhttp/BelieveOkHttpClientAsync.kt).
+=======
+If the SDK threw an exception, but you're _certain_ the version is compatible, then disable the version check using the `checkJacksonVersionCompatibility` on [`BelieveOkHttpClient`](believe-kotlin-client-okhttp/src/main/kotlin/com/believe/api/client/okhttp/BelieveOkHttpClient.kt) or [`BelieveOkHttpClientAsync`](believe-kotlin-client-okhttp/src/main/kotlin/com/believe/api/client/okhttp/BelieveOkHttpClientAsync.kt).
+>>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
 
 > [!CAUTION]
 > We make no guarantee that the SDK works correctly when the Jackson version check is disabled.
@@ -405,8 +558,13 @@ The API may also explicitly instruct the SDK to retry or not retry a request.
 To set a custom number of retries, configure the client using the `maxRetries` method:
 
 ```kotlin
+<<<<<<< HEAD
 import dev.cjav.believe.client.BelieveClient
 import dev.cjav.believe.client.okhttp.BelieveOkHttpClient
+=======
+import com.believe.api.client.BelieveClient
+import com.believe.api.client.okhttp.BelieveOkHttpClient
+>>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
 
 val client: BelieveClient = BelieveOkHttpClient.builder()
     .fromEnv()
@@ -421,7 +579,11 @@ Requests time out after 1 minute by default.
 To set a custom timeout, configure the method call using the `timeout` method:
 
 ```kotlin
+<<<<<<< HEAD
 import dev.cjav.believe.models.characters.CharacterListPage
+=======
+import com.believe.api.models.characters.CharacterListPage
+>>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
 
 val page: CharacterListPage = client.characters().list(RequestOptions.builder().timeout(Duration.ofSeconds(30)).build())
 ```
@@ -429,8 +591,13 @@ val page: CharacterListPage = client.characters().list(RequestOptions.builder().
 Or configure the default for all method calls at the client level:
 
 ```kotlin
+<<<<<<< HEAD
 import dev.cjav.believe.client.BelieveClient
 import dev.cjav.believe.client.okhttp.BelieveOkHttpClient
+=======
+import com.believe.api.client.BelieveClient
+import com.believe.api.client.okhttp.BelieveOkHttpClient
+>>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
 import java.time.Duration
 
 val client: BelieveClient = BelieveOkHttpClient.builder()
@@ -444,8 +611,13 @@ val client: BelieveClient = BelieveOkHttpClient.builder()
 To route requests through a proxy, configure the client using the `proxy` method:
 
 ```kotlin
+<<<<<<< HEAD
 import dev.cjav.believe.client.BelieveClient
 import dev.cjav.believe.client.okhttp.BelieveOkHttpClient
+=======
+import com.believe.api.client.BelieveClient
+import com.believe.api.client.okhttp.BelieveOkHttpClient
+>>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
 import java.net.InetSocketAddress
 import java.net.Proxy
 
@@ -464,8 +636,13 @@ val client: BelieveClient = BelieveOkHttpClient.builder()
 To customize the underlying OkHttp connection pool, configure the client using the `maxIdleConnections` and `keepAliveDuration` methods:
 
 ```kotlin
+<<<<<<< HEAD
 import dev.cjav.believe.client.BelieveClient
 import dev.cjav.believe.client.okhttp.BelieveOkHttpClient
+=======
+import com.believe.api.client.BelieveClient
+import com.believe.api.client.okhttp.BelieveOkHttpClient
+>>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
 import java.time.Duration
 
 val client: BelieveClient = BelieveOkHttpClient.builder()
@@ -487,8 +664,13 @@ If both options are unset, OkHttp's default connection pool settings are used.
 To configure how HTTPS connections are secured, configure the client using the `sslSocketFactory`, `trustManager`, and `hostnameVerifier` methods:
 
 ```kotlin
+<<<<<<< HEAD
 import dev.cjav.believe.client.BelieveClient
 import dev.cjav.believe.client.okhttp.BelieveOkHttpClient
+=======
+import com.believe.api.client.BelieveClient
+import com.believe.api.client.okhttp.BelieveOkHttpClient
+>>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
 
 val client: BelieveClient = BelieveOkHttpClient.builder()
     .fromEnv()
@@ -506,10 +688,17 @@ The SDK consists of three artifacts:
 - `believe-kotlin-core`
   - Contains core SDK logic
   - Does not depend on [OkHttp](https://square.github.io/okhttp)
+<<<<<<< HEAD
   - Exposes [`BelieveClient`](believe-kotlin-core/src/main/kotlin/dev/cjav/believe/client/BelieveClient.kt), [`BelieveClientAsync`](believe-kotlin-core/src/main/kotlin/dev/cjav/believe/client/BelieveClientAsync.kt), [`BelieveClientImpl`](believe-kotlin-core/src/main/kotlin/dev/cjav/believe/client/BelieveClientImpl.kt), and [`BelieveClientAsyncImpl`](believe-kotlin-core/src/main/kotlin/dev/cjav/believe/client/BelieveClientAsyncImpl.kt), all of which can work with any HTTP client
 - `believe-kotlin-client-okhttp`
   - Depends on [OkHttp](https://square.github.io/okhttp)
   - Exposes [`BelieveOkHttpClient`](believe-kotlin-client-okhttp/src/main/kotlin/dev/cjav/believe/client/okhttp/BelieveOkHttpClient.kt) and [`BelieveOkHttpClientAsync`](believe-kotlin-client-okhttp/src/main/kotlin/dev/cjav/believe/client/okhttp/BelieveOkHttpClientAsync.kt), which provide a way to construct [`BelieveClientImpl`](believe-kotlin-core/src/main/kotlin/dev/cjav/believe/client/BelieveClientImpl.kt) and [`BelieveClientAsyncImpl`](believe-kotlin-core/src/main/kotlin/dev/cjav/believe/client/BelieveClientAsyncImpl.kt), respectively, using OkHttp
+=======
+  - Exposes [`BelieveClient`](believe-kotlin-core/src/main/kotlin/com/believe/api/client/BelieveClient.kt), [`BelieveClientAsync`](believe-kotlin-core/src/main/kotlin/com/believe/api/client/BelieveClientAsync.kt), [`BelieveClientImpl`](believe-kotlin-core/src/main/kotlin/com/believe/api/client/BelieveClientImpl.kt), and [`BelieveClientAsyncImpl`](believe-kotlin-core/src/main/kotlin/com/believe/api/client/BelieveClientAsyncImpl.kt), all of which can work with any HTTP client
+- `believe-kotlin-client-okhttp`
+  - Depends on [OkHttp](https://square.github.io/okhttp)
+  - Exposes [`BelieveOkHttpClient`](believe-kotlin-client-okhttp/src/main/kotlin/com/believe/api/client/okhttp/BelieveOkHttpClient.kt) and [`BelieveOkHttpClientAsync`](believe-kotlin-client-okhttp/src/main/kotlin/com/believe/api/client/okhttp/BelieveOkHttpClientAsync.kt), which provide a way to construct [`BelieveClientImpl`](believe-kotlin-core/src/main/kotlin/com/believe/api/client/BelieveClientImpl.kt) and [`BelieveClientAsyncImpl`](believe-kotlin-core/src/main/kotlin/com/believe/api/client/BelieveClientAsyncImpl.kt), respectively, using OkHttp
+>>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
 - `believe-kotlin`
   - Depends on and exposes the APIs of both `believe-kotlin-core` and `believe-kotlin-client-okhttp`
   - Does not have its own logic
@@ -524,16 +713,26 @@ This structure allows replacing the SDK's default HTTP client without pulling in
 To use a customized `OkHttpClient`:
 
 1. Replace your [`believe-kotlin` dependency](#installation) with `believe-kotlin-core`
+<<<<<<< HEAD
 2. Copy `believe-kotlin-client-okhttp`'s [`OkHttpClient`](believe-kotlin-client-okhttp/src/main/kotlin/dev/cjav/believe/client/okhttp/OkHttpClient.kt) class into your code and customize it
 3. Construct [`BelieveClientImpl`](believe-kotlin-core/src/main/kotlin/dev/cjav/believe/client/BelieveClientImpl.kt) or [`BelieveClientAsyncImpl`](believe-kotlin-core/src/main/kotlin/dev/cjav/believe/client/BelieveClientAsyncImpl.kt), similarly to [`BelieveOkHttpClient`](believe-kotlin-client-okhttp/src/main/kotlin/dev/cjav/believe/client/okhttp/BelieveOkHttpClient.kt) or [`BelieveOkHttpClientAsync`](believe-kotlin-client-okhttp/src/main/kotlin/dev/cjav/believe/client/okhttp/BelieveOkHttpClientAsync.kt), using your customized client
+=======
+2. Copy `believe-kotlin-client-okhttp`'s [`OkHttpClient`](believe-kotlin-client-okhttp/src/main/kotlin/com/believe/api/client/okhttp/OkHttpClient.kt) class into your code and customize it
+3. Construct [`BelieveClientImpl`](believe-kotlin-core/src/main/kotlin/com/believe/api/client/BelieveClientImpl.kt) or [`BelieveClientAsyncImpl`](believe-kotlin-core/src/main/kotlin/com/believe/api/client/BelieveClientAsyncImpl.kt), similarly to [`BelieveOkHttpClient`](believe-kotlin-client-okhttp/src/main/kotlin/com/believe/api/client/okhttp/BelieveOkHttpClient.kt) or [`BelieveOkHttpClientAsync`](believe-kotlin-client-okhttp/src/main/kotlin/com/believe/api/client/okhttp/BelieveOkHttpClientAsync.kt), using your customized client
+>>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
 
 ### Completely custom HTTP client
 
 To use a completely custom HTTP client:
 
 1. Replace your [`believe-kotlin` dependency](#installation) with `believe-kotlin-core`
+<<<<<<< HEAD
 2. Write a class that implements the [`HttpClient`](believe-kotlin-core/src/main/kotlin/dev/cjav/believe/core/http/HttpClient.kt) interface
 3. Construct [`BelieveClientImpl`](believe-kotlin-core/src/main/kotlin/dev/cjav/believe/client/BelieveClientImpl.kt) or [`BelieveClientAsyncImpl`](believe-kotlin-core/src/main/kotlin/dev/cjav/believe/client/BelieveClientAsyncImpl.kt), similarly to [`BelieveOkHttpClient`](believe-kotlin-client-okhttp/src/main/kotlin/dev/cjav/believe/client/okhttp/BelieveOkHttpClient.kt) or [`BelieveOkHttpClientAsync`](believe-kotlin-client-okhttp/src/main/kotlin/dev/cjav/believe/client/okhttp/BelieveOkHttpClientAsync.kt), using your new client class
+=======
+2. Write a class that implements the [`HttpClient`](believe-kotlin-core/src/main/kotlin/com/believe/api/core/http/HttpClient.kt) interface
+3. Construct [`BelieveClientImpl`](believe-kotlin-core/src/main/kotlin/com/believe/api/client/BelieveClientImpl.kt) or [`BelieveClientAsyncImpl`](believe-kotlin-core/src/main/kotlin/com/believe/api/client/BelieveClientAsyncImpl.kt), similarly to [`BelieveOkHttpClient`](believe-kotlin-client-okhttp/src/main/kotlin/com/believe/api/client/okhttp/BelieveOkHttpClient.kt) or [`BelieveOkHttpClientAsync`](believe-kotlin-client-okhttp/src/main/kotlin/com/believe/api/client/okhttp/BelieveOkHttpClientAsync.kt), using your new client class
+>>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
 
 ## Undocumented API functionality
 
@@ -544,8 +743,13 @@ The SDK is typed for convenient usage of the documented API. However, it also su
 To set undocumented parameters, call the `putAdditionalHeader`, `putAdditionalQueryParam`, or `putAdditionalBodyProperty` methods on any `Params` class:
 
 ```kotlin
+<<<<<<< HEAD
 import dev.cjav.believe.core.JsonValue
 import dev.cjav.believe.models.characters.CharacterListParams
+=======
+import com.believe.api.core.JsonValue
+import com.believe.api.models.characters.CharacterListParams
+>>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
 
 val params: CharacterListParams = CharacterListParams.builder()
     .putAdditionalHeader("Secret-Header", "42")
@@ -559,9 +763,15 @@ These can be accessed on the built object later using the `_additionalHeaders()`
 To set undocumented parameters on _nested_ headers, query params, or body classes, call the `putAdditionalProperty` method on the nested class:
 
 ```kotlin
+<<<<<<< HEAD
 import dev.cjav.believe.core.JsonValue
 import dev.cjav.believe.models.characters.CharacterCreateParams
 import dev.cjav.believe.models.characters.EmotionalStats
+=======
+import com.believe.api.core.JsonValue
+import com.believe.api.models.characters.CharacterCreateParams
+import com.believe.api.models.characters.EmotionalStats
+>>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
 
 val params: CharacterCreateParams = CharacterCreateParams.builder()
     .emotionalStats(EmotionalStats.builder()
@@ -572,18 +782,32 @@ val params: CharacterCreateParams = CharacterCreateParams.builder()
 
 These properties can be accessed on the nested built object later using the `_additionalProperties()` method.
 
+<<<<<<< HEAD
 To set a documented parameter or property to an undocumented or not yet supported _value_, pass a [`JsonValue`](believe-kotlin-core/src/main/kotlin/dev/cjav/believe/core/Values.kt) object to its setter:
 
 ```kotlin
 import dev.cjav.believe.models.characters.CharacterListParams
+=======
+To set a documented parameter or property to an undocumented or not yet supported _value_, pass a [`JsonValue`](believe-kotlin-core/src/main/kotlin/com/believe/api/core/Values.kt) object to its setter:
+
+```kotlin
+import com.believe.api.models.characters.CharacterListParams
+>>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
 
 val params: CharacterListParams = CharacterListParams.builder().build()
 ```
 
+<<<<<<< HEAD
 The most straightforward way to create a [`JsonValue`](believe-kotlin-core/src/main/kotlin/dev/cjav/believe/core/Values.kt) is using its `from(...)` method:
 
 ```kotlin
 import dev.cjav.believe.core.JsonValue
+=======
+The most straightforward way to create a [`JsonValue`](believe-kotlin-core/src/main/kotlin/com/believe/api/core/Values.kt) is using its `from(...)` method:
+
+```kotlin
+import com.believe.api.core.JsonValue
+>>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
 
 // Create primitive JSON values
 val nullValue: JsonValue = JsonValue.from(null)
@@ -617,6 +841,7 @@ val complexValue: JsonValue = JsonValue.from(mapOf(
 
 Normally a `Builder` class's `build` method will throw [`IllegalStateException`](https://docs.oracle.com/javase/8/docs/api/java/lang/IllegalStateException.html) if any required parameter or property is unset.
 
+<<<<<<< HEAD
 To forcibly omit a required parameter or property, pass [`JsonMissing`](believe-kotlin-core/src/main/kotlin/dev/cjav/believe/core/Values.kt):
 
 ```kotlin
@@ -625,6 +850,16 @@ import dev.cjav.believe.models.characters.CharacterCreateParams
 import dev.cjav.believe.models.characters.CharacterListParams
 import dev.cjav.believe.models.characters.CharacterRole
 import dev.cjav.believe.models.characters.EmotionalStats
+=======
+To forcibly omit a required parameter or property, pass [`JsonMissing`](believe-kotlin-core/src/main/kotlin/com/believe/api/core/Values.kt):
+
+```kotlin
+import com.believe.api.core.JsonMissing
+import com.believe.api.models.characters.CharacterCreateParams
+import com.believe.api.models.characters.CharacterListParams
+import com.believe.api.models.characters.CharacterRole
+import com.believe.api.models.characters.EmotionalStats
+>>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
 
 val params: CharacterListParams = CharacterCreateParams.builder()
     .emotionalStats(EmotionalStats.builder()
@@ -651,10 +886,17 @@ val params: CharacterListParams = CharacterCreateParams.builder()
 To access undocumented response properties, call the `_additionalProperties()` method:
 
 ```kotlin
+<<<<<<< HEAD
 import dev.cjav.believe.core.JsonBoolean
 import dev.cjav.believe.core.JsonNull
 import dev.cjav.believe.core.JsonNumber
 import dev.cjav.believe.core.JsonValue
+=======
+import com.believe.api.core.JsonBoolean
+import com.believe.api.core.JsonNull
+import com.believe.api.core.JsonNumber
+import com.believe.api.core.JsonValue
+>>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
 
 val additionalProperties: Map<String, JsonValue> = client.characters().create(params)._additionalProperties()
 val secretPropertyValue: JsonValue = additionalProperties.get("secretProperty")
@@ -671,7 +913,11 @@ val result = when (secretPropertyValue) {
 To access a property's raw JSON value, which may be undocumented, call its `_` prefixed method:
 
 ```kotlin
+<<<<<<< HEAD
 import dev.cjav.believe.core.JsonField
+=======
+import com.believe.api.core.JsonField
+>>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
 
 val background: JsonField<String> = client.characters().create(params)._background()
 
@@ -693,6 +939,7 @@ if (background.isMissing()) {
 
 In rare cases, the API may return a response that doesn't match the expected type. For example, the SDK may expect a property to contain a `String`, but the API could return something else.
 
+<<<<<<< HEAD
 By default, the SDK will not throw an exception in this case. It will throw [`BelieveInvalidDataException`](believe-kotlin-core/src/main/kotlin/dev/cjav/believe/errors/BelieveInvalidDataException.kt) only if you directly access the property.
 
 Validating the response is _not_ forwards compatible with new types from the API for existing fields.
@@ -701,6 +948,14 @@ If you would still prefer to check that the response is completely well-typed up
 
 ```kotlin
 import dev.cjav.believe.models.characters.Character
+=======
+By default, the SDK will not throw an exception in this case. It will throw [`BelieveInvalidDataException`](believe-kotlin-core/src/main/kotlin/com/believe/api/errors/BelieveInvalidDataException.kt) only if you directly access the property.
+
+If you would prefer to check that the response is completely well-typed upfront, then either call `validate()`:
+
+```kotlin
+import com.believe.api.models.characters.Character
+>>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
 
 val character: Character = client.characters().create(params).validate()
 ```
@@ -708,7 +963,11 @@ val character: Character = client.characters().create(params).validate()
 Or configure the method call to validate the response using the `responseValidation` method:
 
 ```kotlin
+<<<<<<< HEAD
 import dev.cjav.believe.models.characters.CharacterListPage
+=======
+import com.believe.api.models.characters.CharacterListPage
+>>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
 
 val page: CharacterListPage = client.characters().list(RequestOptions.builder().responseValidation(true).build())
 ```
@@ -716,8 +975,13 @@ val page: CharacterListPage = client.characters().list(RequestOptions.builder().
 Or configure the default for all method calls at the client level:
 
 ```kotlin
+<<<<<<< HEAD
 import dev.cjav.believe.client.BelieveClient
 import dev.cjav.believe.client.okhttp.BelieveOkHttpClient
+=======
+import com.believe.api.client.BelieveClient
+import com.believe.api.client.okhttp.BelieveOkHttpClient
+>>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
 
 val client: BelieveClient = BelieveOkHttpClient.builder()
     .fromEnv()

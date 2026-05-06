@@ -1,5 +1,6 @@
 # Changelog
 
+<<<<<<< HEAD
 ## [0.8.1](https://github.com/cjavdev/believe-kotlin/compare/v0.8.0...v0.8.1) (2026-05-05)
 
 
@@ -8,6 +9,8 @@
 * regenerate from believe[#56](https://github.com/cjavdev/believe-kotlin/issues/56) ([bec413b](https://github.com/cjavdev/believe-kotlin/commit/bec413b2573d5d1d75abe083aa6fd581e8e1dd96))
 * regenerate SDKs from believe[#56](https://github.com/cjavdev/believe-kotlin/issues/56) (still publish even half done) ([2269717](https://github.com/cjavdev/believe-kotlin/commit/22697171d6fdda829ab0ea87f2b3150e237fe334))
 
+=======
+>>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
 ## 0.8.0 (2026-04-28)
 
 Full Changelog: [v0.7.0...v0.8.0](https://github.com/cjavdev/believe-kotlin/compare/v0.7.0...v0.8.0)
