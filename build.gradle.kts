@@ -8,7 +8,11 @@ repositories {
 }
 
 allprojects {
+<<<<<<< HEAD
+    group = "dev.cjav.believe"
+=======
     group = "com.believe.api"
+>>>>>>> 7ce8355 (Apply custom code)
     version = "0.8.1" // x-release-please-version
 }
 
