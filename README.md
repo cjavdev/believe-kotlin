@@ -3,6 +3,10 @@
 <!-- x-release-please-start-version -->
 
 <<<<<<< HEAD
+[![Maven Central](https://img.shields.io/maven-central/v/dev.cjav.believe/believe-kotlin)](https://central.sonatype.com/artifact/dev.cjav.believe/believe-kotlin/0.0.1)
+[![javadoc](https://javadoc.io/badge2/dev.cjav.believe/believe-kotlin/0.0.1/javadoc.svg)](https://javadoc.io/doc/dev.cjav.believe/believe-kotlin/0.0.1)
+=======
+<<<<<<< HEAD
 [![Maven Central](https://img.shields.io/maven-central/v/dev.cjav.believe/believe-kotlin)](https://central.sonatype.com/artifact/dev.cjav.believe/believe-kotlin/0.8.1)
 [![javadoc](https://javadoc.io/badge2/dev.cjav.believe/believe-kotlin/0.8.1/javadoc.svg)](https://javadoc.io/doc/dev.cjav.believe/believe-kotlin/0.8.1)
 =======
@@ -14,6 +18,7 @@
 [![javadoc](https://javadoc.io/badge2/com.believe.api/believe-kotlin/0.8.0/javadoc.svg)](https://javadoc.io/doc/com.believe.api/believe-kotlin/0.8.0)
 >>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
 >>>>>>> f4cffe6 (Apply custom code)
+>>>>>>> ddcc5d3 (Apply custom code)
 
 <!-- x-release-please-end -->
 
@@ -38,6 +43,9 @@ Use the Believe MCP Server to enable AI assistants to interact with this API, al
 <!-- x-release-please-start-version -->
 
 <<<<<<< HEAD
+KDocs are available on [javadoc.io](https://javadoc.io/doc/dev.cjav.believe/believe-kotlin/0.0.1).
+=======
+<<<<<<< HEAD
 KDocs are available on [javadoc.io](https://javadoc.io/doc/dev.cjav.believe/believe-kotlin/0.8.1).
 =======
 <<<<<<< HEAD
@@ -46,6 +54,7 @@ KDocs are available on [javadoc.io](https://javadoc.io/doc/dev.cjav.believe/beli
 KDocs are available on [javadoc.io](https://javadoc.io/doc/com.believe.api/believe-kotlin/0.8.0).
 >>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
 >>>>>>> f4cffe6 (Apply custom code)
+>>>>>>> ddcc5d3 (Apply custom code)
 
 <!-- x-release-please-end -->
 
@@ -57,6 +66,9 @@ KDocs are available on [javadoc.io](https://javadoc.io/doc/com.believe.api/belie
 
 ```kotlin
 <<<<<<< HEAD
+implementation("dev.cjav.believe:believe-kotlin:0.0.1")
+=======
+<<<<<<< HEAD
 implementation("dev.cjav.believe:believe-kotlin:0.8.1")
 =======
 <<<<<<< HEAD
@@ -65,6 +77,7 @@ implementation("dev.cjav.believe:believe-kotlin:0.8.1")
 implementation("com.believe.api:believe-kotlin:0.8.0")
 >>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
 >>>>>>> f4cffe6 (Apply custom code)
+>>>>>>> ddcc5d3 (Apply custom code)
 ```
 
 ### Maven
@@ -74,6 +87,9 @@ implementation("com.believe.api:believe-kotlin:0.8.0")
 <<<<<<< HEAD
   <groupId>dev.cjav.believe</groupId>
   <artifactId>believe-kotlin</artifactId>
+<<<<<<< HEAD
+  <version>0.0.1</version>
+=======
   <version>0.8.1</version>
 <<<<<<< HEAD
 =======
@@ -83,6 +99,7 @@ implementation("com.believe.api:believe-kotlin:0.8.0")
   <version>0.8.0</version>
 >>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
 >>>>>>> f4cffe6 (Apply custom code)
+>>>>>>> ddcc5d3 (Apply custom code)
 </dependency>
 ```
 
@@ -628,6 +645,21 @@ val client: BelieveClient = BelieveOkHttpClient.builder()
         "https://example.com", 8080
       )
     ))
+    .build()
+```
+
+If the proxy responds with `407 Proxy Authentication Required`, supply credentials by also configuring `proxyAuthenticator`:
+
+```kotlin
+import dev.cjav.believe.client.BelieveClient
+import dev.cjav.believe.client.okhttp.BelieveOkHttpClient
+import dev.cjav.believe.core.http.ProxyAuthenticator
+
+val client: BelieveClient = BelieveOkHttpClient.builder()
+    .fromEnv()
+    .proxy(...)
+    // Or a custom implementation of `ProxyAuthenticator`.
+    .proxyAuthenticator(ProxyAuthenticator.basic("username", "password"))
     .build()
 ```
 

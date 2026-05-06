@@ -12,6 +12,19 @@ import com.believe.api.core.http.HttpClient
 import com.believe.api.core.http.QueryParams
 import com.believe.api.core.jsonMapper
 import com.fasterxml.jackson.databind.json.JsonMapper
+<<<<<<< HEAD:believe-kotlin-client-okhttp/src/main/kotlin/dev/cjav/believe/client/okhttp/BelieveOkHttpClientAsync.kt
+import dev.cjav.believe.client.BelieveClientAsync
+import dev.cjav.believe.client.BelieveClientAsyncImpl
+import dev.cjav.believe.core.ClientOptions
+import dev.cjav.believe.core.Sleeper
+import dev.cjav.believe.core.Timeout
+import dev.cjav.believe.core.http.Headers
+import dev.cjav.believe.core.http.HttpClient
+import dev.cjav.believe.core.http.ProxyAuthenticator
+import dev.cjav.believe.core.http.QueryParams
+import dev.cjav.believe.core.jsonMapper
+=======
+>>>>>>> ddcc5d3 (Apply custom code):believe-kotlin-client-okhttp/src/main/kotlin/com/believe/api/client/okhttp/BelieveOkHttpClientAsync.kt
 import java.net.Proxy
 import java.time.Clock
 import java.time.Duration
@@ -45,6 +58,7 @@ class BelieveOkHttpClientAsync private constructor() {
         private var clientOptions: ClientOptions.Builder = ClientOptions.builder()
         private var dispatcherExecutorService: ExecutorService? = null
         private var proxy: Proxy? = null
+        private var proxyAuthenticator: ProxyAuthenticator? = null
         private var maxIdleConnections: Int? = null
         private var keepAliveDuration: Duration? = null
         private var sslSocketFactory: SSLSocketFactory? = null
@@ -64,6 +78,14 @@ class BelieveOkHttpClientAsync private constructor() {
         }
 
         fun proxy(proxy: Proxy?) = apply { this.proxy = proxy }
+
+        /**
+         * Provides credentials when an HTTP proxy responds with `407 Proxy Authentication
+         * Required`.
+         */
+        fun proxyAuthenticator(proxyAuthenticator: ProxyAuthenticator?) = apply {
+            this.proxyAuthenticator = proxyAuthenticator
+        }
 
         /**
          * The maximum number of idle connections kept by the underlying OkHttp connection pool.
@@ -322,6 +344,7 @@ class BelieveOkHttpClientAsync private constructor() {
                         OkHttpClient.builder()
                             .timeout(clientOptions.timeout())
                             .proxy(proxy)
+                            .proxyAuthenticator(proxyAuthenticator)
                             .maxIdleConnections(maxIdleConnections)
                             .keepAliveDuration(keepAliveDuration)
                             .dispatcherExecutorService(dispatcherExecutorService)

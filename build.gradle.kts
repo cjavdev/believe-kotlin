@@ -13,6 +13,9 @@ repositories {
 allprojects {
 <<<<<<< HEAD
     group = "dev.cjav.believe"
+<<<<<<< HEAD
+    version = "0.0.1" // x-release-please-version
+=======
     version = "0.8.1" // x-release-please-version
 <<<<<<< HEAD
 =======
@@ -21,6 +24,7 @@ allprojects {
     version = "0.8.0" // x-release-please-version
 >>>>>>> 69ce6e15d401ab6c94a6f25b4ac64e56c368b196
 >>>>>>> f4cffe6 (Apply custom code)
+>>>>>>> ddcc5d3 (Apply custom code)
 }
 
 subprojects {
