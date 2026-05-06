@@ -3,12 +3,17 @@
 <!-- x-release-please-start-version -->
 
 <<<<<<< HEAD
+[![Maven Central](https://img.shields.io/maven-central/v/dev.cjav.believe/believe-kotlin)](https://central.sonatype.com/artifact/dev.cjav.believe/believe-kotlin/0.0.1)
+[![javadoc](https://javadoc.io/badge2/dev.cjav.believe/believe-kotlin/0.0.1/javadoc.svg)](https://javadoc.io/doc/dev.cjav.believe/believe-kotlin/0.0.1)
+=======
+<<<<<<< HEAD
 [![Maven Central](https://img.shields.io/maven-central/v/dev.cjav.believe/believe-kotlin)](https://central.sonatype.com/artifact/dev.cjav.believe/believe-kotlin/0.8.1)
 [![javadoc](https://javadoc.io/badge2/dev.cjav.believe/believe-kotlin/0.8.1/javadoc.svg)](https://javadoc.io/doc/dev.cjav.believe/believe-kotlin/0.8.1)
 =======
 [![Maven Central](https://img.shields.io/maven-central/v/com.believe.api/believe-kotlin)](https://central.sonatype.com/artifact/com.believe.api/believe-kotlin/0.8.1)
 [![javadoc](https://javadoc.io/badge2/com.believe.api/believe-kotlin/0.8.1/javadoc.svg)](https://javadoc.io/doc/com.believe.api/believe-kotlin/0.8.1)
 >>>>>>> 7ce8355 (Apply custom code)
+>>>>>>> a649040 (Apply custom code)
 
 <!-- x-release-please-end -->
 
@@ -30,10 +35,14 @@ Use the Believe MCP Server to enable AI assistants to interact with this API, al
 <!-- x-release-please-start-version -->
 
 <<<<<<< HEAD
+KDocs are available on [javadoc.io](https://javadoc.io/doc/dev.cjav.believe/believe-kotlin/0.0.1).
+=======
+<<<<<<< HEAD
 KDocs are available on [javadoc.io](https://javadoc.io/doc/dev.cjav.believe/believe-kotlin/0.8.1).
 =======
 KDocs are available on [javadoc.io](https://javadoc.io/doc/com.believe.api/believe-kotlin/0.8.1).
 >>>>>>> 7ce8355 (Apply custom code)
+>>>>>>> a649040 (Apply custom code)
 
 <!-- x-release-please-end -->
 
@@ -45,10 +54,14 @@ KDocs are available on [javadoc.io](https://javadoc.io/doc/com.believe.api/belie
 
 ```kotlin
 <<<<<<< HEAD
+implementation("dev.cjav.believe:believe-kotlin:0.0.1")
+=======
+<<<<<<< HEAD
 implementation("dev.cjav.believe:believe-kotlin:0.8.1")
 =======
 implementation("com.believe.api:believe-kotlin:0.8.1")
 >>>>>>> 7ce8355 (Apply custom code)
+>>>>>>> a649040 (Apply custom code)
 ```
 
 ### Maven
@@ -57,7 +70,7 @@ implementation("com.believe.api:believe-kotlin:0.8.1")
 <dependency>
   <groupId>com.believe.api</groupId>
   <artifactId>believe-kotlin</artifactId>
-  <version>0.8.1</version>
+  <version>0.0.1</version>
 </dependency>
 ```
 
