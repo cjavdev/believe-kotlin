@@ -2,8 +2,8 @@
 
 <!-- x-release-please-start-version -->
 
-[![Maven Central](https://img.shields.io/maven-central/v/dev.cjav.believe/believe-kotlin)](https://central.sonatype.com/artifact/dev.cjav.believe/believe-kotlin/0.5.0)
-[![javadoc](https://javadoc.io/badge2/dev.cjav.believe/believe-kotlin/0.5.0/javadoc.svg)](https://javadoc.io/doc/dev.cjav.believe/believe-kotlin/0.5.0)
+[![Maven Central](https://img.shields.io/maven-central/v/dev.cjav.believe/believe-kotlin)](https://central.sonatype.com/artifact/dev.cjav.believe/believe-kotlin/0.8.1)
+[![javadoc](https://javadoc.io/badge2/dev.cjav.believe/believe-kotlin/0.8.1/javadoc.svg)](https://javadoc.io/doc/dev.cjav.believe/believe-kotlin/0.8.0)
 
 <!-- x-release-please-end -->
 
@@ -24,7 +24,7 @@ Use the Believe MCP Server to enable AI assistants to interact with this API, al
 
 <!-- x-release-please-start-version -->
 
-KDocs are available on [javadoc.io](https://javadoc.io/doc/dev.cjav.believe/believe-kotlin/0.5.0).
+KDocs are available on [javadoc.io](https://javadoc.io/doc/dev.cjav.believe/believe-kotlin/0.8.1).
 
 <!-- x-release-please-end -->
 
@@ -35,7 +35,7 @@ KDocs are available on [javadoc.io](https://javadoc.io/doc/dev.cjav.believe/beli
 ### Gradle
 
 ```kotlin
-implementation("dev.cjav.believe:believe-kotlin:0.5.0")
+implementation("dev.cjav.believe:believe-kotlin:0.8.1")
 ```
 
 ### Maven
@@ -44,7 +44,7 @@ implementation("dev.cjav.believe:believe-kotlin:0.5.0")
 <dependency>
   <groupId>dev.cjav.believe</groupId>
   <artifactId>believe-kotlin</artifactId>
-  <version>0.5.0</version>
+  <version>0.8.1</version>
 </dependency>
 ```
 
