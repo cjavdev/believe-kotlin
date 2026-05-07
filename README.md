@@ -351,8 +351,6 @@ while (true) {
 
 ## Logging
 
-The SDK uses the standard [OkHttp logging interceptor](https://github.com/square/okhttp/tree/master/okhttp-logging-interceptor).
-
 Enable logging by setting the `BELIEVE_LOG` environment variable to `info`:
 
 ```sh
@@ -363,6 +361,19 @@ Or to `debug` for more verbose logging:
 
 ```sh
 export BELIEVE_LOG=debug
+```
+
+Or configure the client manually using the `logLevel` method:
+
+```kotlin
+import com.believe.api.client.BelieveClient
+import com.believe.api.client.okhttp.BelieveOkHttpClient
+import com.believe.api.core.LogLevel
+
+val client: BelieveClient = BelieveOkHttpClient.builder()
+    .fromEnv()
+    .logLevel(LogLevel.INFO)
+    .build()
 ```
 
 ## ProGuard and R8
