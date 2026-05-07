@@ -5,7 +5,6 @@ package dev.cjav.believe.errors
 import dev.cjav.believe.core.JsonValue
 import dev.cjav.believe.core.checkRequired
 import dev.cjav.believe.core.http.Headers
-import dev.cjav.believe.core.jsonMapper
 
 class UnexpectedStatusCodeException
 private constructor(
@@ -13,11 +12,7 @@ private constructor(
     private val headers: Headers,
     private val body: JsonValue,
     cause: Throwable?,
-) :
-    BelieveServiceException(
-        "$statusCode: ${if (body.isMissing()) "Unknown" else jsonMapper().writeValueAsString(body)}",
-        cause,
-    ) {
+) : BelieveServiceException("$statusCode: $body", cause) {
 
     override fun statusCode(): Int = statusCode
 

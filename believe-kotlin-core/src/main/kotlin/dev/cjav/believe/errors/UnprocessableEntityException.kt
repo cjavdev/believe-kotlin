@@ -5,14 +5,10 @@ package dev.cjav.believe.errors
 import dev.cjav.believe.core.JsonValue
 import dev.cjav.believe.core.checkRequired
 import dev.cjav.believe.core.http.Headers
-import dev.cjav.believe.core.jsonMapper
 
 class UnprocessableEntityException
 private constructor(private val headers: Headers, private val body: JsonValue, cause: Throwable?) :
-    BelieveServiceException(
-        "422: ${if (body.isMissing()) "Unknown" else jsonMapper().writeValueAsString(body)}",
-        cause,
-    ) {
+    BelieveServiceException("422: $body", cause) {
 
     override fun statusCode(): Int = 422
 
