@@ -1,39 +1,5 @@
 # Changelog
 
-## [0.8.1](https://github.com/cjavdev/believe-kotlin/compare/v0.8.0...v0.8.1) (2026-05-05)
-
-
-### Chores
-
-* regenerate from believe[#56](https://github.com/cjavdev/believe-kotlin/issues/56) ([bec413b](https://github.com/cjavdev/believe-kotlin/commit/bec413b2573d5d1d75abe083aa6fd581e8e1dd96))
-* regenerate SDKs from believe[#56](https://github.com/cjavdev/believe-kotlin/issues/56) (still publish even half done) ([2269717](https://github.com/cjavdev/believe-kotlin/commit/22697171d6fdda829ab0ea87f2b3150e237fe334))
-
-## 0.8.0 (2026-04-28)
-
-Full Changelog: [v0.7.0...v0.8.0](https://github.com/cjavdev/believe-kotlin/compare/v0.7.0...v0.8.0)
-
-### Features
-
-* support setting headers via env ([f45f7f8](https://github.com/cjavdev/believe-kotlin/commit/f45f7f851fab607341c7baf19eb5682d6b6d91bd))
-
-## 0.7.0 (2026-04-27)
-
-Full Changelog: [v0.6.0...v0.7.0](https://github.com/cjavdev/believe-kotlin/compare/v0.6.0...v0.7.0)
-
-### Features
-
-* **api:** manual updates ([c07fb90](https://github.com/cjavdev/believe-kotlin/commit/c07fb901ae57630e71506951d203217f8196a15c))
-* **api:** manual updates ([4ed0fd8](https://github.com/cjavdev/believe-kotlin/commit/4ed0fd854b2f2b9d2d67c27dc21a74f7959d87bd))
-
-## 0.6.0 (2026-04-24)
-
-Full Changelog: [v0.5.0...v0.6.0](https://github.com/cjavdev/believe-kotlin/compare/v0.5.0...v0.6.0)
-
-### Features
-
-* **api:** manual updates ([e3a2bc8](https://github.com/cjavdev/believe-kotlin/commit/e3a2bc80e536e359100ce78cfa7b8b6ff8d0dfa6))
-* **api:** manual updates ([4a28d68](https://github.com/cjavdev/believe-kotlin/commit/4a28d683189c01f8009c5a3a317b342118cc8b3e))
-
 ## 0.5.0 (2026-04-22)
 
 Full Changelog: [v0.4.0...v0.5.0](https://github.com/cjavdev/believe-kotlin/compare/v0.4.0...v0.5.0)
