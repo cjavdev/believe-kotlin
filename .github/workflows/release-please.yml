@@ -10,6 +10,7 @@ permissions:
 
 jobs:
   release-please:
+    if: github.repository == 'cjavdev/believe-kotlin'
     runs-on: ubuntu-latest
 
     steps:
